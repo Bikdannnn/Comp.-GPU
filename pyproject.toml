@@ -1,0 +1,19 @@
+[project]
+name = "gpu-matmul-py"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "M. Wildan Humaidi S. Budi", email = "wildanhumaidi5579@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numba-cuda[cu12]>=0.30.4",
+    "numpy<2.5",
+]
+
+[project.scripts]
+gpu-matmul-py = "gpu_matmul_py:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
